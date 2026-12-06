@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Command Center</title>
+<meta name="description" content="Social Command Center is a private Windows desktop app that helps one creator plan, track and publish videos across their own YouTube channels.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --fg:#1b2230; --muted:#5b6578; --bg:#f7f8fb; --card:#ffffff; --line:#dfe3ea; --accent:#3d63f0; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6e9f0; --muted:#9aa3b5; --bg:#0d1118; --card:#151b25; --line:#263042; --accent:#6f8cff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 40px; }
+  header { display:flex; align-items:center; gap:16px; margin-bottom: 28px; }
+  header img { width:56px; height:56px; }
+  h1 { font-size: 30px; margin:0; letter-spacing:-0.01em; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  p, li { color: var(--fg); }
+  .lead { font-size: 18px; color: var(--muted); margin-top: 4px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 22px 0; }
+  ul { padding-left: 20px; }
+  a { color: var(--accent); }
+  footer { border-top:1px solid var(--line); margin-top: 40px; padding-top: 16px; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="" width="56" height="56">
+    <div>
+      <h1>Social Command Center</h1>
+      <div class="lead">A private desktop planner for one creator's own YouTube channels.</div>
+    </div>
+  </header>
+
+  <p>Social Command Center is a Windows desktop app that runs on the creator's own computer. It is not a website or an online service, and it has no user accounts of its own. It is used by its developer to manage their own channels.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">What it does</h2>
+    <ul>
+      <li>Shows, each day, which channel needs a new video and which finished videos are still waiting to be uploaded.</li>
+      <li>Reads the channel's own analytics (views, watch time, subscribers) so the creator can see which channels are growing.</li>
+      <li>Matches finished video files in the creator's local project folders with the videos already published on the channel.</li>
+      <li>Optionally uploads a video to the creator's own channel, only after the creator confirms it in the app.</li>
+    </ul>
+  </div>
+
+  <h2>Google sign-in</h2>
+  <p>The app uses Google sign-in so the creator can connect their own YouTube channels. It asks for read-only access to the channel and its YouTube Analytics, and for upload permission only if the creator chooses to publish from the app. Everything it receives stays on the creator's computer. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="https://github.com/social-command-center/social-command-center.github.io/issues">Contact</a>
+  </footer>
+</main>
+</body>
+</html>
